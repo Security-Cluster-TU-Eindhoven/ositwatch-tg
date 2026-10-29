@@ -2,7 +2,7 @@
 
 This folder holds the code behind the experiments in the OSITWATCH-TG paper. It trains and runs two systems on Telegram messages about cybercrime trading:
 
-- **OSITWATCH-TG**: a multi-task model that predicts message relevance, entities (13 types) and relations (`offers`, `requests`, `targets`, `has`)
+- **OSITWATCH-TG**: a multi-task model that predicts message relevance, entities (13 types) and relations (`offers`, `requests`, `targets`, `has`).
 - **GLiNER-RE**: the `knowledgator/gliner-relex-large-v0.5` baseline, zero-shot or fine-tuned
 
 It also scores both systems against a labelled test set.
@@ -66,6 +66,10 @@ Training data and test sets use the same JSON format: a `labeled_data` list with
 ## OSITWATCH-TG
 
 `main.py` checks `--model-path` first. If a checkpoint exists there, it loads it and only predicts. Otherwise it trains on `--data`, saves the checkpoint to `--model-path`, and then predicts on `--gt`.
+
+### Model checkpoint
+
+Download the trained model (`ositwatch.pt`, 1 GB) from the [v1.0 release](https://github.com/Security-Cluster-TU-Eindhoven/ositwatch-tg/releases/tag/v1.0) and place it in `fine_tuned_models/`
 
 ### Training
 
