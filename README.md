@@ -1,4 +1,4 @@
-# OSITWATCH-TG: training and evaluation
+# OSITWATCH-TG: Towards CTI Knowledge Graphs from Telegram Cybercrime Market Communities
 
 This folder holds the code behind the experiments in the OSITWATCH-TG paper. It trains and runs two systems on Telegram messages about cybercrime trading:
 
